@@ -1,12 +1,7 @@
-// app.js — INTENTIONALLY VULNERABLE
-const { exec } = require('child_process');
+// app.js — FIXED
 
 function runUserCode(input) {
-  return eval(input); // Semgrep: eval-detected
+  return JSON.parse(input);
 }
 
-function runCommand(cmd) {
-  exec(cmd); // Semgrep: child-process
-}
-
-module.exports = { runUserCode, runCommand };
+module.exports = { runUserCode };

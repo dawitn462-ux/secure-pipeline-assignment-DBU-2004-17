@@ -19,6 +19,6 @@
   },
   "homepage": "https://github.com/dawitn462-ux/secure-pipeline-assignment-DBU-2004-17#readme",
   "dependencies": {
-    "lodash": "^4.17.15"
+    "lodash": "^4.18.1"
   }
 }
