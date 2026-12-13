@@ -1,0 +1,16 @@
+# security-policy.yaml
+
+policy:
+  hard_gate:
+    fail_on:
+      - severity: CRITICAL
+
+  soft_gate:
+    warn_on:
+      - severity: MEDIUM
+      - severity: LOW
+
+  exceptions:
+    - cve_id: CVE-2020-8203
+      reason: "Accepted risk; mitigated by input validation"
+      expires: "2027-01-12"
