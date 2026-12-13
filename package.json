@@ -1,0 +1,21 @@
+{
+  "name": "secure-pipeline-assignment-dbu-2004-17",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dawitn462-ux/secure-pipeline-assignment-DBU-2004-17.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/dawitn462-ux/secure-pipeline-assignment-DBU-2004-17/issues"
+  },
+  "homepage": "https://github.com/dawitn462-ux/secure-pipeline-assignment-DBU-2004-17#readme"
+}
