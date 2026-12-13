@@ -1,0 +1,10 @@
+title = "Custom Gitleaks Configuration"
+
+useDefault = true
+
+[[rules]]
+id = "test-secret-access-key"
+description = "Detect hardcoded secret access keys"
+regex = '''(?i)secretAccessKey\s*:\s*"([^"]{20,})"'''
+secretGroup = 1
+keywords = ["secretAccessKey"]
